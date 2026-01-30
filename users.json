@@ -1,0 +1,13 @@
+{
+    "Reni": {
+        "password": "2001",
+        "history": [
+            {
+                "predicted_goal": "Weight Loss",
+                "recommended_dosage": 2.5,
+                "recommended_protein_g_per_day": 107.2,
+                "recommended_water_L_per_day": 2.7
+            }
+        ]
+    }
+}

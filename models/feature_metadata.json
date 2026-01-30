@@ -1,0 +1,44 @@
+{
+  "features": [
+    "Age",
+    "Gender",
+    "Height (cm)",
+    "Weight (kg)",
+    "Body Fat %",
+    "Muscle Mass (kg)",
+    "BMI",
+    "Workout Type",
+    "Intensity",
+    "Duration (minutes per session)",
+    "Frequency (sessions per week)",
+    "Diet Type",
+    "Meals per day",
+    "Sleep Hours per night",
+    "Energy Level (1\u20135)",
+    "Recovery Score",
+    "Activity Index",
+    "Goal"
+  ],
+  "numeric": [
+    "Age",
+    "Gender",
+    "Height (cm)",
+    "Weight (kg)",
+    "Body Fat %",
+    "Muscle Mass (kg)",
+    "BMI",
+    "Workout Type",
+    "Intensity",
+    "Duration (minutes per session)",
+    "Frequency (sessions per week)",
+    "Diet Type",
+    "Meals per day",
+    "Sleep Hours per night",
+    "Energy Level (1\u20135)",
+    "Recovery Score",
+    "Activity Index"
+  ],
+  "categorical": [
+    "Goal"
+  ]
+}

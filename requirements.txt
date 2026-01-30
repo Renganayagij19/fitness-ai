@@ -1,0 +1,14 @@
+Django>=4.0,<5.0
+djangorestframework
+pandas
+numpy
+scikit-learn
+joblib
+matplotlib
+shap
+sentence-transformers
+faiss-cpu
+uvicorn
+python-multipart
+requests
+python-dotenv
